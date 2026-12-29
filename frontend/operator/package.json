@@ -11,14 +11,14 @@
   },
   "dependencies": {
     "@tanstack/react-query": "^5.0.0",
-    "axios": "^1.6.0",
-    "i18next": "^23.7.6",
+    "axios": "^1.23.0",
+    "i18next": "^26.7.2",
     "i18next-browser-languagedetector": "^7.2.0",
     "lucide-react": "^0.412.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
-    "react-i18next": "^13.5.0",
-    "react-router-dom": "^7.18.4",
+    "react-i18next": "^17.1.13",
+    "react-router-dom": "^7.18.8",
     "recharts": "^2.10.0",
     "three": "^0.158.0"
   },
@@ -37,6 +37,6 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^5.2.2",
     "typescript-eslint": "^8.71.1",
-    "vite": "^7.3.7"
+    "vite": "^7.3.8"
   }
 }
