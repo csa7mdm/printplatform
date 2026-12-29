@@ -10,27 +10,27 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@hookform/resolvers": "^3.3.4",
+    "@hookform/resolvers": "^5.9.2",
     "@radix-ui/react-accordion": "^1.1.2",
     "@radix-ui/react-dialog": "^1.0.5",
     "@radix-ui/react-label": "^2.0.2",
     "@radix-ui/react-slot": "^1.0.2",
     "@radix-ui/react-tabs": "^1.0.4",
     "@tanstack/react-query": "^5.28.4",
-    "axios": "^1.6.8",
+    "axios": "^1.23.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.0",
     "date-fns": "^3.6.0",
-    "i18next": "^23.7.6",
+    "i18next": "^26.7.2",
     "i18next-browser-languagedetector": "^7.2.0",
     "lucide-react": "^0.412.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "react-hook-form": "^7.51.1",
-    "react-i18next": "^13.5.0",
-    "react-router-dom": "^7.18.4",
+    "react-i18next": "^17.1.13",
+    "react-router-dom": "^7.18.8",
     "tailwind-merge": "^2.2.2",
-    "zod": "^3.22.4"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
@@ -47,6 +47,6 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^5.2.2",
     "typescript-eslint": "^8.71.1",
-    "vite": "^7.3.7"
+    "vite": "^7.3.8"
   }
 }
